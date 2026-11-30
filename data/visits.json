@@ -1,6 +1,6 @@
 {
   "people": 320,
-  "visits": 430,
+  "visits": 431,
   "days": {
     "2026-08-13": {
       "visits": 19,
@@ -782,7 +782,7 @@
       ]
     },
     "2026-11-29": {
-      "visits": 3,
+      "visits": 4,
       "ids": [
         "469faabf63a385c0",
         "8f3531ba0befcf04",
