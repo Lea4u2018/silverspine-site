@@ -100,13 +100,13 @@ export default function LaunchMilestoneCountdown({
         aria-live="polite"
       >
         <span className="font-semibold text-center">
-          Official release is live · Digital {NOVEL_PRICING.retail} · Paperback {NOVEL_PRICING.paperback} · Hardcover {NOVEL_PRICING.hardcover}
+          Coming {NOVEL_PRICING.releaseLabel} · Digital {NOVEL_PRICING.retail} · Paperback {NOVEL_PRICING.paperback} · Hardcover {NOVEL_PRICING.hardcover}
         </span>
         <Link
           href="/shop"
           className="font-bold text-[#dfcfb5] underline underline-offset-2"
         >
-          Shop now
+          Get the Sneak Peek
         </Link>
       </div>
     );

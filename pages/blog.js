@@ -1077,7 +1077,7 @@ export default function Blog() {
               <button onClick={() => setShowList(false)} className="text-gray-300 hover:text-white">✕</button>
             </div>
             <p className="text-sm text-gray-300 mb-4 leading-relaxed">
-              Get launch updates for The Beautiful Beast and the seven-fold chronicle — sneak peek news, the Dec 15 Gumroad Insider Deal, and December 25 release-day alerts. Plus: 3 lucky sleuths win a free FULL digital copy (announced mid-December). The full digital file is not available until December 25.
+              Get launch updates for The Beautiful Beast and the seven-fold chronicle — sneak peek news, the Dec 15 Gumroad Insider Deal, and Winter 2027 release-day alerts. Plus: 3 lucky sleuths win a free FULL digital copy (announced mid-December). The full digital file is not available until Winter 2027.
             </p>
             <LaunchListForm requestEmail={REQUEST_EMAIL} />
             <div className="flex justify-end mt-4">
